@@ -1,0 +1,289 @@
+{VERSION 6 0 "IBM INTEL NT" "6.0" }
+{USTYLETAB {CSTYLE "Maple Input" -1 0 "Courier" 0 1 255 0 0 1 0 1 0 0 
+1 0 0 0 0 1 }{CSTYLE "2D Math" -1 2 "Times" 0 1 0 0 0 0 0 0 2 0 0 0 0 
+0 0 1 }{CSTYLE "2D Output" 2 20 "" 0 1 0 0 255 1 0 0 0 0 0 0 0 0 0 1 }
+{PSTYLE "Normal" -1 0 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 0 1 2 2 2 2 
+2 2 1 1 1 1 }1 1 0 0 0 0 1 0 1 0 2 2 0 1 }{PSTYLE "Text Output" -1 6 
+1 {CSTYLE "" -1 -1 "Courier" 1 10 0 0 255 1 2 2 2 2 2 1 2 1 3 1 }1 1 
+0 0 0 0 1 0 1 0 2 2 0 1 }{PSTYLE "Maple Output" -1 11 1 {CSTYLE "" -1 
+-1 "Times" 1 12 0 0 0 1 2 2 2 2 2 2 1 1 1 1 }3 3 0 0 0 0 1 0 1 0 2 2 
+0 1 }{PSTYLE "Maple Output" -1 12 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 
+0 1 2 2 2 2 2 2 1 1 1 1 }1 3 0 0 0 0 1 0 1 0 2 2 0 1 }}
+{SECT 0 {EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 13 "exit;restart;" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%%exitG" }}}{EXCHG {PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 103 "libname:=`C:/Grtii(6)/Lib`,libname:\nreadlib(grii):g
+rtensor():grOptionMetricPath:=`C:/Grtii(6)/Metrics`:" }}{PARA 11 "" 1 
+"" {XPPMATH 20 "6#%=GRTensorII~Version~1.79~(R4)G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%06~February~2001G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%
+ZDeveloped~by~Peter~Musgrave,~Denis~Pollney~and~Kayll~LakeG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%DCopyright~1994-2001~by~the~authors.G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%inLatest~version~available~from:~http
+://grtensor.phy.queensu.ca/G" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 
+0 12 "makeg(Kerr);" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "" 
+{TEXT -1 1 " " }}{PARA 6 "" 1 "" {TEXT -1 46 "Makeg 2.0: GRTensor metr
+ic/basis entry utility" }}{PARA 6 "" 1 "" {TEXT -1 1 " " }}{PARA 6 "" 
+1 "" {TEXT -1 41 "To quit makeg, type 'exit' at any prompt." }}{PARA 
+6 "" 1 "" {TEXT -1 1 " " }}{PARA 6 "" 1 "" {TEXT -1 44 "Do you wish to
+ enter a 1) metric [g(dn,dn)]," }}{PARA 6 "" 1 "" {TEXT -1 44 "       \+
+                2) line element [ds]," }}{PARA 6 "" 1 "" {TEXT -1 63 "
+                       3) non-holonomic basis [e(1)...e(n)], or" }}
+{PARA 6 "" 1 "" {TEXT -1 49 "                       4) NP tetrad [l,n,
+m,mbar]?" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}}{EXCHG {PARA 0 "makeg>" 
+0 "" {MPLTEXT 1 0 2 "1;" }}{PARA 6 "" 1 "" {TEXT -1 50 "Enter coordina
+tes as a LIST (eg. [t,r,theta,phi]):" }}}{EXCHG {PARA 0 "makeg>" 0 "" 
+{MPLTEXT 1 0 16 "[t,r,theta,phi];" }}{PARA 6 "" 1 "" {TEXT -1 30 "Is t
+he metric  1) Diagonal, or" }}{PARA 6 "" 1 "" {TEXT -1 28 "           \+
+    2) Symmetric?" }}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 2 "2;
+" }}{PARA 6 "" 1 "" {TEXT -1 13 "Enter g[t,t]:" }}}{EXCHG {PARA 0 "mak
+eg>" 0 "" {MPLTEXT 1 0 36 "(-1+(2*m*r)/(r^2+a^2*cos(theta)^2));" }}
+{PARA 6 "" 1 "" {TEXT -1 13 "Enter g[t,r]:" }}}{EXCHG {PARA 0 "makeg>
+" 0 "" {MPLTEXT 1 0 2 "0;" }}{PARA 6 "" 1 "" {TEXT -1 17 "Enter g[t,th
+eta]:" }}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 2 "0;" }}{PARA 6 "
+" 1 "" {TEXT -1 15 "Enter g[t,phi]:" }}}{EXCHG {PARA 0 "makeg>" 0 "" 
+{MPLTEXT 1 0 49 "(-2*m*a*r*sin(theta)^2/(r^2 +a^2 *cos(theta)^2));" }}
+{PARA 6 "" 1 "" {TEXT -1 13 "Enter g[r,r]:" }}}{EXCHG {PARA 0 "makeg>
+" 0 "" {MPLTEXT 1 0 42 "(r^2 +a^2*cos(theta)^2)/((r^2)-2*m*r+a^2);" }}
+{PARA 6 "" 1 "" {TEXT -1 17 "Enter g[r,theta]:" }}}{EXCHG {PARA 0 "mak
+eg>" 0 "" {MPLTEXT 1 0 2 "0;" }}{PARA 6 "" 1 "" {TEXT -1 15 "Enter g[r
+,phi]:" }}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 2 "0;" }}{PARA 6 
+"" 1 "" {TEXT -1 21 "Enter g[theta,theta]:" }}}{EXCHG {PARA 0 "makeg>
+" 0 "" {MPLTEXT 1 0 24 "(r^2+a^2 *cos(theta)^2);" }}{PARA 6 "" 1 "" 
+{TEXT -1 19 "Enter g[theta,phi]:" }}}{EXCHG {PARA 0 "makeg>" 0 "" 
+{MPLTEXT 1 0 2 "0;" }}{PARA 6 "" 1 "" {TEXT -1 17 "Enter g[phi,phi]:" 
+}}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 73 "sin(theta)^2*(r^2+a^2
++(2*m*r*a^2*sin(theta)^2)/(r^2 +a^2 *cos(theta)^2));" }}{PARA 6 "" 1 "
+" {TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 67 "If there are any comple
+x valued coordinates, constants or functions" }}{PARA 6 "" 1 "" {TEXT 
+-1 66 "for this spacetime, please enter them as a SET ( eg. \{ z, psi \+
+\} )." }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 33 "
+Complex quantities [default=\{\}]: " }}}{EXCHG {PARA 0 "makeg>" 0 "" 
+{MPLTEXT 1 0 3 "\{\};" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%AThe~values~
+you~have~entered~are:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%,Coordinat
+esG7&%\"tG%\"rG%&thetaG%$phiG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%(Met
+ric:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%\"tG\"\"\"&%!GF'F
+),&F)!\"\"**\"\"#F)%\"mGF)%\"rGF),&*$)F1F/F)F)*&)%\"aGF/F))-%$cosG6#%&
+thetaGF/F)F)F-F)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%\"tG\"
+\"\"&%!G6#%\"rGF)\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%
+\"tG\"\"\"&%!G6#%&thetaGF)\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&
+&%\"gG6#%\"tG\"\"\"&%!G6#%$phiGF),$*.\"\"#F)%\"mGF)%\"aGF)%\"rGF)-%$si
+nG6#%&thetaGF0,&*$)F3F0F)F)*&)F2F0F))-%$cosGF6F0F)F)!\"\"F@" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%\"rG\"\"\"&%!G6#%\"tGF)\"\"!" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%\"rG\"\"\"&%!GF'F)*&,&*$)F
+(\"\"#F)F)*&)%\"aGF0F))-%$cosG6#%&thetaGF0F)F)F),(F.F)*(F0F)%\"mGF)F(F
+)!\"\"*$F2F)F)F<" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%\"rG\"
+\"\"&%!G6#%&thetaGF)\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG
+6#%\"rG\"\"\"&%!G6#%$phiGF)\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*
+&&%\"gG6#%&thetaG\"\"\"&%!G6#%\"tGF)\"\"!" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/*&&%\"gG6#%&thetaG\"\"\"&%!G6#%\"rGF)\"\"!" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%&thetaG\"\"\"&%!GF'F),&*$)%\"rG
+\"\"#F)F)*&)%\"aGF0F))-%$cosGF'F0F)F)" }}{PARA 11 "" 1 "" {XPPMATH 20 
+"6#/*&&%\"gG6#%&thetaG\"\"\"&%!G6#%$phiGF)\"\"!" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/*&&%\"gG6#%$phiG\"\"\"&%!G6#%\"tGF),$*.\"\"#F)%\"mGF)%
+\"aGF)%\"rGF)-%$sinG6#%&thetaGF0,&*$)F3F0F)F)*&)F2F0F))-%$cosGF6F0F)F)
+!\"\"F@" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%$phiG\"\"\"&%!G
+6#%\"rGF)\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG6#%$phiG\"
+\"\"&%!G6#%&thetaGF)\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%\"gG
+6#%$phiG\"\"\"&%!GF'F)*&)-%$sinG6#%&thetaG\"\"#F),(*$)%\"rGF2F)F)*$)%
+\"aGF2F)F)*.F2F)%\"mGF)F6F)F9F2F.F2,&F4F)*&F8F))-%$cosGF0F2F)F)!\"\"F)
+F)" }}{PARA 6 "" 1 "" {TEXT -1 54 "You may choose to 0) Use the metric
+ WITHOUT saving it," }}{PARA 6 "" 1 "" {TEXT -1 46 "                  \+
+1) Save the metric as it is," }}{PARA 6 "" 1 "" {TEXT -1 54 "         \+
+         2) Correct an element of the metric," }}{PARA 6 "" 1 "" 
+{TEXT -1 41 "                  3) Re-enter the metric," }}{PARA 6 "" 
+1 "" {TEXT -1 54 "                  4) Add/change constraint equations
+, " }}{PARA 6 "" 1 "" {TEXT -1 47 "                  5) Add a text des
+cription, or" }}{PARA 6 "" 1 "" {TEXT -1 61 "                  6) Aban
+don this metric and return to Maple." }}{PARA 6 "" 1 "" {TEXT -1 0 "" 
+}}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 2 "0:" }}{PARA 6 "" 1 "" 
+{TEXT -1 38 "Calculated ds for Kerr (0.000000 sec.)" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#/%2Default~spacetimeG%%KerrG" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%8For~the~Kerr~spacetime:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%,CoordinatesG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%\"x
+G6#%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%#x~G%\"aGK%'vectorG6#7&
+%\"tG%\"rG%&thetaG%$phiGQ(pprint06\"" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#%-Line~elementG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*$)%$~dsG\"\"#\"
+\"\",,*(,&F(!\"\"**F'F(%\"mGF(%\"rGF(,&*$)F/F'F(F(*&)%\"aGF'F()-%$cosG
+6#%&thetaGF'F(F(F,F(F(%#~dGF()%\"tG%#2~GF(F(*6\"\"%F(F.F(F5F(F/F(-%$si
+nGF9F'F0F,F;F()F=%\"~GF(%#d~GF()%$phiGFDF(F,**F0F(,(F1F(*(F'F(F.F(F/F(
+F,*$F4F(F(F,F;F()F/F>F(F(*(F0F(F;F()F:F>F(F(**)FAF'F(,(F1F(FKF(*.F'F(F
+.F(F/F(F5F'FAF'F0F,F(F(F;F()FGF>F(F(" }}{PARA 6 "" 1 "" {TEXT -1 18 "m
+akeg() completed." }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 17 "grcalc
+(G(dn,dn));" }}{PARA 6 "" 1 "" {TEXT -1 48 "Calculated g(dn,dn,pdn) fo
+r Kerr (0.016000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Calculated Chr(
+dn,dn,dn) for Kerr (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 40 "Cal
+culated detg for Kerr (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 44 "
+Calculated g(up,up) for Kerr (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT 
+-1 49 "Calculated Chr(dn,dn,up) for Kerr (0.031000 sec.)" }}{PARA 6 "
+" 1 "" {TEXT -1 44 "Calculated R(dn,dn) for Kerr (0.031000 sec.)" }}
+{PARA 6 "" 1 "" {TEXT -1 47 "Calculated Ricciscalar for Kerr (0.000000
+ sec.)" }}{PARA 6 "" 1 "" {TEXT -1 44 "Calculated G(dn,dn) for Kerr (0
+.047000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"$D\"!
+\"$" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 20 "grdisplay(G(dn,dn));
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Kerr~spacetime:G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%3Covariant~EinsteinG" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#-%\"GG6$%#dnGF&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6
+#/&%#G~G6#*&%\"tG\"\"\"%\"tGF)%J~5655~words.~Exceeds~grOptionDisplayLi
+mitG" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/&%#G~G6#*&%\"tG\"\"\"%$phiGF)
+*.-%$sinG6#%&thetaG\"\"#%\"aG\"\"$%\"mGF),jw**\"\")F)%\"rGF))F1\"#5F))
+-%$cosGF.\"\"'F)!\"\"**\"\"%F))F7\"\"(F))F1F@F))F;F0F)F>**\"#AF))F7F6F
+)F3F))F1F0F)F>**\"#?F)FAF))F3F0F)FHF)F)**\"#6F))F7F=F)F3F)FCF)F>**F6F)
+)F7\"\"&F)FKF)FCF)F)*(F6F))F7\"\"*F)FHF)F)*(F@F)FAF)FCF)F)*(FBF))F7F9F
+)F3F)F>*(F@F)FSF)FKF)F>**F6F)FSF)FHF)FDF)F>**F@F))F7F2F))F1F6F)F:F)F>*
+*\"#CF)FPF))F1F=F))F;F@F)F>**\"#7F)FenF)FfnF)FjnF)F>**F\\oF)FAF)FCF)Fj
+nF)F>*(F8F))F;F6F)F3F)F>*(F8F)F:F)F3F)F)**F6F)F7F)F8F)F_oF)F)**\"#;F)F
+enF)FfnF)F_oF)F)**F6F)FSF)FHF))F,F0F)F>**F@F)FAF)FCF)FeoF)F>**F\\oF)FC
+F)F:F)FAF)F)**F6F)FPF)FinF)F_oF)F)**F@F)FKF)FeoF)FSF)F)**F6F))F3F2F)Fe
+oF)FGF)F>**FBF)F3F)FeoF)FWF)F)**F@F)FKF)FSF)FDF)F)**FBF)F3F)FWF)FDF)F)
+**F6F)F[pF)FGF)FDF)F>*.\"#NF)F3F)FfnF)FeoF)FjnF))F7F0F)F>*.\"#mF))F7F@
+F)FinF)FjnF)F3F)FeoF)F>*.\"#GF)FenF)FinF)FjnF)FKF)FeoF)F)*.\"#!)F)FKF)
+FPF)FCF)FDF)FeoF)F)*.FMF)FinF)FepF)FDF)F3F)FeoF)F>*.\"#QF)FNF)FCF)FDF)
+F3F)FeoF)F>*.FhnF)FinF)FDF)FKF)FenF)FeoF)F)*.FhnF)FinF)FDF)FenF)FKF))F
+,F@F)F>*.\"#[F)FCF)FDF)F[pF)FepF)FeoF)F>*.FcoF)FinF)FeoF)F:F)FKF)FenF)
+F>*.F=F)FbpF)FfnF)F:F)F3F)FeoF)F)*.FcoF)FbpF)FfnF)FjnF)F3F)F_qF)F)*.F@
+F)FepF)FinF)FDF)F3F)F_qF)F)*.\"#KF)FKF)FCF)F_qF)FPF)FDF)F>*.FhnF)F[pF)
+FCF)F_qF)FepF)FDF)F)*.\"#))F)FKF)FHF)FeoF)FAF)FDF)F)*.FJF)FKF)FCF)FeoF
+)FPF)FjnF)F)*.FaqF)F[pF)FHF)FeoF)FNF)FDF)F>*.\"#RF)F3F)FHF)FeoF)FGF)FD
+F)F>*.\"#VF)F3F)FCF)FeoF)FNF)FjnF)F>*.FhnF)F[pF)FCF)FeoF)FepF)FjnF)F)*
+.F@F)FNF)FCF)F_qF)F3F)FDF)F)*.FcoF)FinF)F_qF)FepF)FjnF)F3F)F)*.F6F)Fin
+F)F_qF)FenF)FjnF)FKF)F>*.F2F)FinF)FeoF)FepF)F:F)F3F)F)*.F6F)FinF))F,F=
+F)FDF)FenF)FKF)F)*,\"#\\F)FGF)FHF)FDF)F3F)F)*,FTF)FbpF)FfnF)F:F)F3F)F>
+*,\"#TF)FepF)FinF)F:F)F3F)F>*,\"#ZF)FepF)FinF)FjnF)F3F)F)*,\"#DF)FNF)F
+CF)FjnF)F3F)F)*,\"#>F)FbpF)FfnF)FjnF)F3F)F)*,\"#MF)FGF)F3F)FHF)FeoF)F)
+*,\"#WF)FAF)FKF)FHF)FeoF)F>*,\"#BF)FNF)F3F)FCF)FeoF)F)*,FJF)FenF)FinF)
+FjnF)FKF)F>*,F@F)FPF)FCF)FjnF)FKF)F>*,FhnF)FPF)FKF)FCF)FeoF)F>*,\"#LF)
+FNF)FCF)FDF)F3F)F)*,FBF)FepF)F3F)FinF)FDF)F)*,F6F)FinF)FDF)FKF)FenF)F>
+*,FaqF)FCF)FDF)FKF)FPF)F>*,\"#%)F)FKF)FAF)FHF)FDF)F>*,FcoF)F[pF)FNF)FH
+F)FeoF)F)*,FaqF)FHF)FDF)F[pF)FNF)F)*,FhnF)FCF)FDF)F[pF)FepF)F)*,FhnF)F
+KF)FPF)FCF)F_qF)F)*,FgpF)FinF)F:F)FKF)FenF)F)*,FhnF)FCF)FjnF)F[pF)FepF
+)F>**F3F)F8F)FeoF)F:F)F>*,F\\oF)FNF)F3F)FCF)F_qF)F>*,FhnF)FKF)FHF)F_qF
+)FAF)F)*,F6F)F[pF)FHF)F_qF)FNF)F>*,F\\oF)FGF)FHF)F_qF)F3F)F>*,FhnF)FPF
+)FinF)FeoF)FjnF)F)*,F\\oF)FenF)FfnF)FeoF)FjnF)F)*,F\\oF)FAF)FCF)FeoF)F
+jnF)F)*,F6F)FPF)FCF)FgrF)FKF)F>*,FcoF)FfnF)FeoF)FenF)F:F)F)*,F6F)F8F)F
+eoF)F7F)F:F)F)*,F6F)FinF)FeoF)FPF)F:F)F)*,\"#kF)FKF)FAF)FHF)FjnF)F)*,F
+^sF)F3F)FNF)FCF)F:F)F>*,\"#FF)F3F)FGF)FHF)FjnF)F>*,FfsF)FPF)FCF)F:F)FK
+F)F)*,\"#SF)FNF)FHF)FjnF)F[pF)F>*,F9F)FbpF)FfnF)F_oF)F3F)F>*,\"#8F)Fep
+F)FinF)F_oF)F3F)F>*(F@F))F7FMF)FeoF)F>*(F@F)FDF)FavF)F>*&F@F)FavF)F)**
+F6F)F[pF)FNF)FHF)F>*(F6F)F[pF)FGF)F)**FcoF)FPF)FinF)F:F)F)F),0*&FCF)FD
+F)F)*(FbpF)FHF)FDF)F)*&FHF)FbpF)F)*,F0F)F3F)F7F)FHF)FeoF)F)**F0F)F3F)F
+7F)FHF)F>*$FepF)F)*(F0F)F3F)FenF)F>!\"#,&*$FbpF)F)*&FHF)FDF)F)!\"%" }}
+{PARA 12 "" 1 "" {XPPMATH 20 "6#/&%#G~G6#*&%\"rG\"\"\"%\"rGF)*0%\"aG\"
+\"#%\"mGF)%\"rGF),\\t**\"#9F))F,\"\")F))-%$cosG6#%&thetaG\"\"'F))-%$si
+nGF8F-F)F)*()F/\"\"%F))F,F@F)F;F)F)*&\"\"$F))F/F4F)F)*&FAF)F?F)F)*(F@F
+))F.F-F))F/F:F)F)**\"\"(F)F3F)F;F))F6F@F)!\"\"**F-F)F?F)FAF))F<F@F)FL*
+*\"#6F)F?F)FAF)F5F)F)**F-F)FHF))F,F-F)FKF)F)**F-F)FRF)FNF)FHF)FL**F:F)
+)F,F:F))F6F4F))F/F-F)F)**F4F))F/FJF)F.F)F;F)F)**F@F)FHF)FGF)F;F)FL**F4
+F)FYF))F6F-F)F.F)F)**F@F)FGF)FHF)FfnF)FL**F:F)FHF)FRF)FfnF)FL**\"\"*F)
+F?F)FAF)FKF)FL**FCF)F?F)FAF)FfnF)FL**\"#7F)FWF)FUF)FKF)FL**F:F)FUF)F5F
+)FWF)F)*.F@F)FGF)FWF)FAF)FfnF)FNF)FL*.\"#?F)FAF)FKF)F;F))F/FCF)F.F)FL*
+.F@F)FAF)FKF)FGF)FWF)F;F)FL*.\"#5F)FAF)FNF)FfnF)FboF)F.F)FL*.F]oF)FUF)
+)F<F:F)FfnF)F.F)F/F)F)*.FaoF)FUF)FKF)F.F)F/F)FNF)F)*.F4F)FUF)F5F)F.F)F
+/F)F;F)F)*.F4F)FGF)F?F)FRF)FfnF)F;F)F)*.F]oF)F.F))F/\"\"&F)FRF)F;F)Ffn
+F)FL*.F4F)FUF)FfnF)F.F)F/F)F;F)F)*.F4F)FGF)FAF)FWF)F;F)FfnF)F)*.F@F)Fb
+oF)F.F)FAF)F;F)FfnF)FL*.\"#KF)FUF)FKF)F.F)F/F)F;F)FL*.\"#AF)FUF)FfnF)F
+.F)F/F)FNF)FL*,F4F)FGF)F?F)FRF)FfnF)FL*,F4F)FGF)FRF)F?F)F;F)FL*,F]oF)F
+\\pF)F.F)FRF)F;F)F)*,F:F)FboF)F.F)FAF)FNF)F)*,FaoF)F.F)F\\pF)FRF)FfnF)
+F)*,F-F)F.F)FboF)FAF)FKF)F)*,F2F)F.F)FboF)FAF)FfnF)F)*,F]oF)F.F)F/F)FU
+F)FKF)F)*,F@F)FGF)FAF)FWF)FfnF)FL*,F-F)FUF)FfnF)F.F)F/F)F)*,F:F)FWF)FU
+F)F;F)FfnF)FL*,F:F)F?F)FAF)F;F)FfnF)FL*,FeoF)FUF)F;F)FKF)FWF)F)*,\"#<F
+)FAF)FKF)F;F)F?F)F)*,F:F)FWF)FUF)FNF)FfnF)F)*,F:F)FAF)FNF)FfnF)F?F)F)*
+,F4F)FUF)FNF)FKF)FWF)F)*,F2F)FUF)F5F)FWF)F;F)F)*,FeoF)F.F)F\\pF)FRF)FK
+F)FL*,F2F)F.F)FboF)FAF)F5F)FL*,F@F)FGF)F?F)FRF)FKF)F)*,F@F)FAF)FgoF)Fb
+oF)F.F)FL*,F2F)FUF)F5F)F.F)F/F)FL*,F@F)FAF)FKF)FGF)FWF)F)*,F@F)F?F)FGF
+)FRF)FNF)F)*,F-F)F.F)F\\pF)FRF)FNF)FL*&F3F)FKF)FL*(F:F)F3F)FVF)F)*(FCF
+)F;F)FDF)FL*(FCF)FDF)FfnF)FL*(F]pF)F3F)F5F)FL**F4F)F3F)FNF)FKF)F)**F-F
+)FHF)FRF)F;F)FL**FeoF)F.F)F\\pF)FRF)FL**F@F)FGF)FRF)F?F)F)**F-F)FboF)F
+.F)FAF)FL*(F@F)FHF)FRF)F)*(F4F)F.F)FYF)FLF),&*$FWF)F)*&FRF)FfnF)F)!\"#
+,0*&FAF)FfnF)F)*(FWF)FRF)FfnF)F)*&FRF)FWF)F)*,F-F)F.F)F/F)FRF)F;F)F)**
+F-F)F.F)F/F)FRF)FL*$F?F)F)*(F-F)F.F)FboF)FLF_s,(F]sF)*(F-F)F.F)F/F)FL*
+$FRF)F)FL" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/&%#G~G6#*&%\"rG\"\"\"%&t
+hetaGF),$*.,ds**\"\"%F))%\"rG\"\"'F)%\"mGF))%\"aG\"\"#F)F)**F/F))F1\"
+\"&F))F3F6F)F4F)!\"\"*&)F1\"\"(F)F4F)F;*(F/F))F1\"\")F)F3F)F)*(F/F)F=F
+)F:F)F;*$)F1\"\"*F)F;**F6F)F=F)F4F))-%$cosG6#%&thetaGF6F)F;*(F1F))F5FA
+F))FHF2F)F;**F6F))F1\"\"$F))F5F2F)FNF)F)**FQF)FPF)FRF))FHF/F)F;*(F=F)F
+4F))-%$sinGFJF6F)F)**FQF)F8F))F5F/F)FGF)F;**F/F)F3F)FVF)F@F)F;**F/F)F:
+F)FVF)F=F)F)**FQF)FTF)F=F)F4F)F)**FQF)FNF)F8F)FZF)F)*()FHFAF)FPF)FRF)F
+)*(FjnF)F1F)FMF)F)**F/F)FGF)F@F)F3F)F;**F/F)F:F)F=F)FGF)F)*.FAF)F:F)FR
+F))FWF/F)FGF)F1F)F;*.F/F)F:F)FRF)FVF)FGF)F1F)F)*.F/F)FRF)F:F))FWF2F)FG
+F)F1F)F)*.\"#8F))F1F6F)FRF)FTF)F3F)FVF)F;*.F/F)FRF)FTF)F:F)F1F)FVF)F;*
+.F2F)FRF)FGF)F3F)FeoF)FVF)F)*.\"#CF)F:F)FZF)FPF)FVF)FGF)F)*.\"#6F))F1F
+/F)F3F)FZF)FVF)FGF)F;*.F2F)FeoF)FRF)F_oF)FGF)F3F)F;*.\"#<F)F3F)FVF)F0F
+)F4F)FGF)F;*.\"#5F)F3F)FVF)F\\pF)FZF)FTF)F;*.\"#?F)F:F)FVF)F8F)F4F)FGF
+)F)*.F/F)F:F)FVF)FPF)FZF)FTF)F;*.F2F)F\\pF)FZF)F_oF)FGF)F3F)F;*.FcpF)F
+PF)FZF)F_oF)FGF)F:F)F;*.FQF)FVF)FRF)FNF)F3F)FeoF)F)*.FQF)F_oF)FeoF)FRF
+)FTF)F3F)F)*.F/F)F_oF)FRF)FTF)F:F)F1F)F)*&FGF)FDF)F)*&FVF)FDF)F)*,F9F)
+F0F)F3F)F4F)FVF)F)*,F/F)FeoF)FRF)FTF)F3F)F)*,F/F)F\\pF)FZF)FTF)F3F)F;*
+,FAF)F\\pF)F3F)FZF)FGF)F)*,F/F)F0F)F3F)F4F)FGF)F)*,\"#7F)F8F)F:F)F4F)F
+VF)F;*,F/F)FRF)FNF)F3F)FeoF)F;*,F/F)FZF)FTF)F:F)FPF)F)*,F/F)F:F)FZF)FP
+F)FGF)F;*,FEF)F\\pF)F3F)FZF)FVF)F)*,FQF)FPF)FRF)FVF)FTF)F)*,FQF)F8F)FZ
+F)FVF)FGF)F)*,FQF)F3F)FMF)FVF)FTF)F;*,FEF)F\\pF)FZF)F_oF)F3F)F;*,FQF)F
+VF)F=F)F4F)FGF)F)**FVF)F1F)FMF)FNF)F)**FVF)FPF)FRF)FNF)F)*,FQF)FVF)F8F
+)FZF)FTF)F)*,FQF)FVF)FMF)FNF)F3F)F)*,FEF)F_oF)F0F)F3F)F4F)F;*,\"#;F)F_
+oF)F8F)F:F)F4F)F)*,FQF)F_oF)F3F)FMF)FTF)F)*,FAF)FTF)F0F)F3F)F4F)F;*,F/
+F)FNF)F\\pF)F3F)FZF)F;*,\"#KF)F:F)FPF)FZF)F_oF)F)*,FbrF)F:F)FPF)FZF)FV
+F)F;*,FbrF)FZF)F:F)FPF)FboF)F;*,F/F)F4F)F8F)FTF)F:F)F)F)F5F6FHF),&*$Fe
+oF)F)*&F4F)FGF)F)!\"#,0*&FZF)FGF)F)*(FeoF)F4F)FGF)F)*&F4F)FeoF)F)*,F6F
+)F3F)F1F)F4F)FVF)F)**F6F)F3F)F1F)F4F)F;*$F\\pF)F)*(F6F)F3F)FPF)F;F^sFW
+F;F;" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/&%#G~G6#*&%&thetaG\"\"\"%&the
+taGF),$*,%\"aG\"\"#%\"mGF),ft**\"#;F))%\"rG\"\"'F)F/F))F-F.F)!\"\"**\"
+\")F))F4\"\"&F))F/F.F)F6F)F)**F;F))F4\"\"%F)F/F))F-F?F)F7**\"\"$F)F:F)
+F@F))-%$cosG6#%&thetaGF?F)F)*,\"#CF)F<F)F:F)F6F))FDF.F)F7*,\"#7F))F-F5
+F)FJF)F/F))F4F.F)F)*()F-F9F))FDF5F)F/F)F7**\"\"(F)F4F)FPF)FCF)F7**F?F)
+FMF))F4FBF)FJF)F7*(F/F)FPF)FCF)F)*(FSF))F4FSF)F6F)F)*(\"#>F))F4F9F)F/F
+)F7*(F2F)FXF)F<F)F)*(FBF)F@F)F:F)F)*&F5F))F4\"\"*F)F)*,F;F)F4F)FPF))-%
+$sinGFFF.F)FCF)F)*,F.F)FUF)FMF)F\\oF)FJF)F)*,F.F)FPF)F4F))F]oF?F)FCF)F
+)*,F.F)FMF)FUF)FaoF)FCF)F)*,F.F)FMF)FUF)FaoF)FJF)F)*,F.F)F@F)F:F)FaoF)
+FJF)F)*.F?F)FMF)FNF))F]oF5F)FJF)F/F)F)**FBF)F:F)F@F)F\\oF)F7**F5F)FXF)
+F6F)FJF)F7**F?F)F4F)FPF)FQF)F)**\"#=F)FUF)FMF)FQF)F)**\"#:F)FUF)FMF)FC
+F)F7**FSF)FXF)F6F)F\\oF)F7**FLF)F:F)F@F)FJF)F7**FZF)F/F)F\\oF)FenF)F)*
+*F2F)F<F)F\\oF)FXF)F7*(FCF)FXF)F6F)F7**F5F)FQF)F:F)F@F)F)*()FDF9F)FUF)
+FMF)F)**FBF)FepF)F4F)FPF)F)**FZF)FJF)FenF)F/F)F)**F2F)F<F)FXF)FJF)F7*.
+F]pF)FNF)FMF)FCF)F/F)F\\oF)F7*.\"#?F)FMF)FJF)F/F)FNF)F\\oF)F7*.\"#[F)F
+<F)F@F)FUF)F\\oF)FJF)F)*.\"#`F)F>F)F/F)F@F)F\\oF)FJF)F7*.F?F)FNF)FMF)F
+aoF)FJF)F/F)F)*.\"#6F)F/F)F\\oF)F3F)F6F)FJF)F7*,F/F)F\\oF)F>F)F@F)FCF)
+F)*.FIF)F<F)F\\oF)F:F)F6F)FJF)F)*.FIF)F<F)F\\oF)FUF)F@F)FCF)F7*.FLF)F>
+F)F@F)FaoF)FJF)F/F)F)*.FIF)FUF)F@F)FaoF)FJF)F<F)F7*.FBF)F\\oF)FMF)FQF)
+F/F)FNF)F)*.FSF)FaoF)FNF)FMF)FCF)F/F)F)*(F5F)FJF)FinF)F7*(F5F)F\\oF)Fi
+nF)F7*,FZF)F3F)F/F)F6F)F\\oF)F)*,F9F)FNF)FMF)FCF)F/F)F)*,\"#DF)F>F)F@F
+)FCF)F/F)F7*,\"#TF)F>F)F/F)F@F)FJF)F)*,FIF)F3F)F/F)F6F)FJF)F)*,F2F)F:F
+)F<F)F6F)F\\oF)F7*,F[qF)FMF)FQF)F/F)FNF)F7*,FIF)F@F)FCF)F<F)FUF)F)*,FI
+F)F<F)F@F)FUF)FJF)F7*,\"#5F)F>F)F/F)F@F)F\\oF)F)*,FZF)FUF)FMF)F\\oF)FC
+F)F)*,FSF)F:F)F@F)F\\oF)FJF)F)*,F.F)F/F)FPF)F\\oF)FCF)F7*,F;F)F>F)F@F)
+FaoF)F/F)F7**F\\oF)FXF)F6F)FJF)F7*,F;F)F\\oF)F4F)FPF)FQF)F)*,FBF)F\\oF
+)FUF)FMF)FQF)F)*,F9F)F\\oF)F:F)F@F)FCF)F)**F\\oF)FPF)FQF)F/F)F)*,FBF)F
+aoF)F3F)F/F)F6F)F7*,F9F)FaoF)F:F)F<F)F6F)F)**FaoF)F/F)FPF)FCF)F)*,F9F)
+FCF)F3F)F/F)F6F)F7*,FbqF)FQF)F>F)F/F)F@F)F7*,F2F)F6F)F:F)FCF)F<F)F)F),
+&*$FNF)F)*&F6F)FJF)F)!\"#,0*&F@F)FJF)F)*(FNF)F6F)FJF)F)*&F6F)FNF)F)*,F
+.F)F/F)F4F)F6F)F\\oF)F)**F.F)F/F)F4F)F6F)F7*$F>F)F)*(F.F)F/F)FUF)F7F[t
+F7" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/&%#G~G6#*&%$phiG\"\"\"%$phiGF)%
+J~7300~words.~Exceeds~grOptionDisplayLimitG" }}}{EXCHG {PARA 0 "> " 0 
+"" {MPLTEXT 1 0 18 "gralter(G(dn,dn));" }}{PARA 6 "" 1 "" {TEXT -1 48 
+"Component simplification of a GRTensorII object:" }}{PARA 6 "" 1 "" 
+{TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 59 "(use ?name for help on a \+
+particular simplification routine)" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}
+{PARA 6 "" 1 "" {TEXT -1 30 "Choose which routine to apply:" }}{PARA 
+6 "" 1 "" {TEXT -1 9 " 0)  none" }}{PARA 6 "" 1 "" {TEXT -1 58 " 1)  s
+implify()          try all simplification techniques" }}{PARA 6 "" 1 "
+" {TEXT -1 50 " 2)  simplify[trig]      apply trig simplification" }}
+{PARA 6 "" 1 "" {TEXT -1 52 " 3)  simplify[power]     simplify powers,
+ exp and ln" }}{PARA 6 "" 1 "" {TEXT -1 58 " 4)  simplify[hypergeom] s
+implify hypergeometric functions" }}{PARA 6 "" 1 "" {TEXT -1 67 " 5)  \+
+simplify[radical]   convert radicals,log,exp to canonical form" }}
+{PARA 6 "" 1 "" {TEXT -1 13 " 6)  expand()" }}{PARA 6 "" 1 "" {TEXT 
+-1 13 " 7)  factor()" }}{PARA 6 "" 1 "" {TEXT -1 13 " 8)  normal()" }}
+{PARA 6 "" 1 "" {TEXT -1 11 " 9)  sort()" }}{PARA 6 "" 1 "" {TEXT -1 
+49 "10)  simplify[sqrt,symbolic] allows sqrt(r^2) = r" }}{PARA 6 "" 1 
+"" {TEXT -1 52 "11)  simplify[trigsin]       trig simp biased to sin" 
+}}{PARA 6 "" 1 "" {TEXT -1 31 "12)  Apply constraint equations" }}
+{PARA 6 "" 1 "" {TEXT -1 33 "13)  Apply constraints repeatedly" }}
+{PARA 6 "" 1 "" {TEXT -1 33 "14)  other user specified routine" }}
+{PARA 6 "" 1 "" {TEXT -1 44 "Number of routine to apply (followed by ;
+) >" }}}{EXCHG {PARA 0 "gralter>" 0 "" {MPLTEXT 1 0 2 "2;" }}{PARA 6 "
+" 1 "" {TEXT -1 52 "Applying routine `simplify[trig]` to object G(dn,d
+n)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"$>#!\"$" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 20 "grdisplay(G(dn,dn));" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Kerr~spacetime:G" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%3Covariant~EinsteinG" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#-%\"GG6$%#dnGF&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&
+%#G~G6#%\"aG\"\"\"&%!G6#%\"bGF)%8All~components~are~zeroG" }}}{EXCHG 
+{PARA 0 "> " 0 "" {MPLTEXT 1 0 0 "" }}}}{MARK "22 1 0" 0 }{VIEWOPTS 1 
+1 0 1 1 1803 1 1 1 1 }{PAGENUMBERS 0 1 2 33 1 1 }

@@ -1,0 +1,153 @@
+{VERSION 6 0 "IBM INTEL NT" "6.0" }
+{USTYLETAB {CSTYLE "Maple Input" -1 0 "Courier" 0 1 255 0 0 1 0 1 0 0 
+1 0 0 0 0 1 }{CSTYLE "2D Math" -1 2 "Times" 0 1 0 0 0 0 0 0 2 0 0 0 0 
+0 0 1 }{CSTYLE "2D Output" 2 20 "" 0 1 0 0 255 1 0 0 0 0 0 0 0 0 0 1 }
+{PSTYLE "Normal" -1 0 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 0 1 2 2 2 2 
+2 2 1 1 1 1 }1 1 0 0 0 0 1 0 1 0 2 2 0 1 }{PSTYLE "Text Output" -1 6 
+1 {CSTYLE "" -1 -1 "Courier" 1 10 0 0 255 1 2 2 2 2 2 1 2 1 3 1 }1 1 
+0 0 0 0 1 0 1 0 2 2 0 1 }{PSTYLE "Maple Output" -1 11 1 {CSTYLE "" -1 
+-1 "Times" 1 12 0 0 0 1 2 2 2 2 2 2 1 1 1 1 }3 3 0 0 0 0 1 0 1 0 2 2 
+0 1 }{PSTYLE "Normal" -1 256 1 {CSTYLE "" -1 -1 "Times" 1 14 0 0 0 1 
+2 2 2 2 2 2 1 1 1 1 }1 1 0 0 0 0 1 0 1 0 2 2 0 1 }}
+{SECT 0 {EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 14 "exist;restart;" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%&existG" }}}{EXCHG {PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 110 "libname := `C:/Grtii(6)/Lib`, libname:\nreadlib(grii
+):\ngrtensor():\ngrOptionMetricPath := `C:/Grtii(6)/Metrics`:" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%=GRTensorII~Version~1.79~(R4)G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%06~February~2001G" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%ZDeveloped~by~Peter~Musgrave,~Denis~Pollney~and~Kayl
+l~LakeG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%DCopyright~1994-2001~by~th
+e~authors.G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%inLatest~version~avail
+able~from:~http://grtensor.phy.queensu.ca/G" }}}{EXCHG {PARA 0 "> " 0 
+"" {MPLTEXT 1 0 11 "makeg(frw):" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}
+{PARA 6 "" 1 "" {TEXT -1 1 " " }}{PARA 6 "" 1 "" {TEXT -1 46 "Makeg 2.
+0: GRTensor metric/basis entry utility" }}{PARA 6 "" 1 "" {TEXT -1 1 "
+ " }}{PARA 6 "" 1 "" {TEXT -1 41 "To quit makeg, type 'exit' at any pr
+ompt." }}{PARA 6 "" 1 "" {TEXT -1 1 " " }}{PARA 6 "" 1 "" {TEXT -1 44 
+"Do you wish to enter a 1) metric [g(dn,dn)]," }}{PARA 6 "" 1 "" 
+{TEXT -1 44 "                       2) line element [ds]," }}{PARA 6 "
+" 1 "" {TEXT -1 63 "                       3) non-holonomic basis [e(1
+)...e(n)], or" }}{PARA 6 "" 1 "" {TEXT -1 49 "                       4
+) NP tetrad [l,n,m,mbar]?" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}}{EXCHG 
+{PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 2 "1:" }}{PARA 6 "" 1 "" {TEXT -1 
+50 "Enter coordinates as a LIST (eg. [t,r,theta,phi]):" }}}{EXCHG 
+{PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 19 "[t, r, theta, phi];" }}{PARA 6 
+"" 1 "" {TEXT -1 30 "Is the metric  1) Diagonal, or" }}{PARA 6 "" 1 "
+" {TEXT -1 28 "               2) Symmetric?" }}}{EXCHG {PARA 0 "makeg>
+" 0 "" {MPLTEXT 1 0 2 "1:" }}{PARA 6 "" 1 "" {TEXT -1 13 "Enter g[t,t]
+:" }}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 3 "-1:" }}{PARA 6 "" 
+1 "" {TEXT -1 13 "Enter g[r,r]:" }}}{EXCHG {PARA 0 "makeg>" 0 "" 
+{MPLTEXT 1 0 21 "a(t)^2/(1 - K * r^2):" }}{PARA 6 "" 1 "" {TEXT -1 21 
+"Enter g[theta,theta]:" }}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 
+11 "a(t)^2*r^2:" }}{PARA 6 "" 1 "" {TEXT -1 17 "Enter g[phi,phi]:" }}}
+{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 24 "a(t)^2*r^2*sin(theta)^2:
+" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 67 "If th
+ere are any complex valued coordinates, constants or functions" }}
+{PARA 6 "" 1 "" {TEXT -1 66 "for this spacetime, please enter them as \+
+a SET ( eg. \{ z, psi \} )." }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 
+6 "" 1 "" {TEXT -1 33 "Complex quantities [default=\{\}]: " }}}{EXCHG 
+{PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 3 "\{\}:" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%AThe~values~you~have~entered~are:G" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#/%,CoordinatesG7&%\"tG%\"rG%&thetaG%$phiG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%(Metric:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#/*&&%\"gG6#%\"aG\"\"\"&%!G6#%\"bGF)K%'matrixG6#7&7&!\"\"\"\"!F4F47&F
+4*&-%\"aG6#%\"tG\"\"#,&F)F)*&%\"KGF))%\"rGF;F)F3F3F4F47&F4F4*&)F7F;F)F
+?F)F47&F4F4F4*(FCF)F?F))-%$sinG6#%&thetaGF;F)Q(pprint06\"" }}{PARA 6 "
+" 1 "" {TEXT -1 54 "You may choose to 0) Use the metric WITHOUT saving
+ it," }}{PARA 6 "" 1 "" {TEXT -1 46 "                  1) Save the met
+ric as it is," }}{PARA 6 "" 1 "" {TEXT -1 54 "                  2) Cor
+rect an element of the metric," }}{PARA 6 "" 1 "" {TEXT -1 41 "       \+
+           3) Re-enter the metric," }}{PARA 6 "" 1 "" {TEXT -1 54 "   \+
+               4) Add/change constraint equations, " }}{PARA 6 "" 1 "
+" {TEXT -1 47 "                  5) Add a text description, or" }}
+{PARA 6 "" 1 "" {TEXT -1 61 "                  6) Abandon this metric \+
+and return to Maple." }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}}{EXCHG {PARA 
+0 "makeg>" 0 "" {MPLTEXT 1 0 2 "0:" }}{PARA 6 "" 1 "" {TEXT -1 37 "Cal
+culated ds for frw (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#
+/%2Default~spacetimeG%$frwG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%7For~t
+he~frw~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%,CoordinatesG" 
+}}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%\"xG6#%#upG" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/)%#x~G%\"aGK%'vectorG6#7&%\"tG%\"rG%&thetaG%$phiGQ(ppr
+int06\"" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%-Line~elementG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/*$)%$~dsG\"\"#\"\"\",**&%#~dGF()%\"tG%#2~GF
+(!\"\"**-%\"aG6#F-F',&F(F(*&%\"KGF()%\"rGF'F(F/F/F+F()F8F.F(F(**)F1F'F
+(F7F(F+F()%&thetaGF.F(F(*,F;F(F7F()-%$sinG6#F=F'F(F+F()%$phiGF.F(F(" }
+}{PARA 6 "" 1 "" {TEXT -1 18 "makeg() completed." }}}{EXCHG {PARA 0 ">
+ " 0 "" {MPLTEXT 1 0 72 "grforget(U(up)):\ngrdef(`U\{^a\} := [1, 0, 0,
+ 0]`):\ngrnormalize(U(up), -1):" }}{PARA 6 "" 1 "" {TEXT -1 35 "Compon
+ents assigned for metric: frw" }}{PARA 6 "" 1 "" {TEXT -1 28 "Created \+
+definition for U(up)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%LThe~componen
+ts~of~the~normalized~vector~areG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)
+%\"UG%\"tG\"\"\"" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%\"UG%\"rG\"\"!
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%\"UG%&thetaG\"\"!" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#/)%\"UG%$phiG\"\"!" }}{PARA 6 "" 1 "" {TEXT -1 
+66 "Do you wish to overwrite U(up) with the normalized vector? (1=yes)
+" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}}{EXCHG {PARA 0 "grnormalize>" 0 "
+" {MPLTEXT 1 0 2 "1;" }}{PARA 6 "" 1 "" {TEXT -1 27 "U(up) has been ov
+erwritten." }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 99 "grdef(`Tm\{a \+
+b\} := (rho(t)+p(t))*U\{a\}*U\{b\} + p(t)*g\{a b\}`):\ngrcalc(Tm(dn,dn
+)):\ngrdisplay(Tm(dn,dn)):" }}{PARA 6 "" 1 "" {TEXT -1 68 "This object
+ is already defined. The new definition has been ignored." }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%7For~the~frw~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#%*Tm(dn,dn)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%#TmG6$%#dnGF&
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%#TmG6#%\"aG\"\"\"&%!G6#%\"bGF
+)K%'matrixG6#7&7&-%$rhoG6#%\"tG\"\"!F7F77&F7,$*(-%\"pGF5F)-F(F5\"\"#,&
+F)!\"\"*&%\"KGF))%\"rGF>F)F)F@F@F7F77&F7F7*(F;F))F=F>F)FCF)F77&F7F7F7*
+*F;F)FGF)FCF))-%$sinG6#%&thetaGF>F)Q(pprint06\"" }}}{EXCHG {PARA 0 "> \+
+" 0 "" {MPLTEXT 1 0 40 " grcalc(G(dn,dn)):\n grdisplay(G(dn,dn)):" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#%7For~the~frw~spacetime:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%3Covariant~EinsteinG" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#-%\"GG6$%#dnGF&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%#G~G6#%\"aG
+\"\"\"&%!G6#%\"bGF)K%'matrixG6#7&7&,$*(\"\"$F),&*$)-%%diffG6$-F(6#%\"t
+GF>\"\"#F)F)%\"KGF)F)F<!\"#F)\"\"!FBFB7&FB*&,(*(F?F)F<F)-F:6$F<-%\"$G6
+$F>F?F)F)F7F)F@F)F),&F)!\"\"*&F@F))%\"rGF?F)F)FMFBFB7&FBFB,(**F?F)F<F)
+FOF)FGF)FMFNFM*&F8F)FOF)FMFB7&FBFBFB,(*,F?F)F<F)FOF))-%$sinG6#%&thetaG
+F?F)FGF)FM*(F@F)FOF)FXF)FM*(F8F)FOF)FXF)FMQ(pprint06\"" }}}{EXCHG 
+{PARA 0 "> " 0 "" {MPLTEXT 1 0 148 " grdef(`kappa := 8*Pi`): # Natural
+ units: G = c = 1\n grdef(`EinEq\{a b\} := G\{a b\} - kappa*Tm\{a b\}`
+):\n grcalc(EinEq(dn,dn)):\n grdisplay(EinEq(dn,dn)):" }}{PARA 6 "" 1 
+"" {TEXT -1 68 "This object is already defined. The new definition has
+ been ignored." }}{PARA 6 "" 1 "" {TEXT -1 68 "This object is already \+
+defined. The new definition has been ignored." }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#%7For~the~frw~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%-EinEq
+(dn,dn)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%&EinEqG6$%#dnGF&" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/*&&%&EinEqG6#%\"aG\"\"\"&%!G6#%\"bGF)
+K%'matrixG6#7&7&,$*(,(*(\"\"$F))%\"cG\"\"%F))-%%diffG6$-F(6#%\"tGFA\"
+\"#F)!\"\"*(F7F)F8F)%\"KGF)FC*,\"\")F)%#PiGF)%\"GGF)-%$rhoGF@F))F?FBF)
+F)F)F?!\"#F9!\"%FC\"\"!FOFO7&FO*(,***FBF)F8F)F?F)-F=6$F?-%\"$G6$FAFBF)
+F)*&F8F)F;F)F)*&F8F)FEF)F)*,FGF)FHF)FIF)-%\"pGF@F)FLF)F)F)F9FN,&F)FC*&
+FEF))%\"rGFBF)F)FCFOFO7&FOFO,$*(F[oFBFRF)F9FNFCFO7&FOFOFO,$**F[oFB-%$s
+inG6#%&thetaGFBFRF)F9FNFCQ(pprint06\"" }}}{EXCHG {PARA 11 "" 1 "" 
+{XPPMATH 20 "6#>%$solG7$<#/-%\"aG6#%\"tG*$)-%'RootOfG6#,,*(\"\"#\"\"\"
+)%#_ZG\"\"$F4)*$)F6F3F4,$*(F7F4F3!\"\"%\"WGF4F4F4F=*(F7F4%$_C1GF4F+F4F
+4**F7F4F@F4F+F4F>F4F4*&F7F4%$_C2GF4F4*(F7F4FCF4F>F4F4F3F4<#/-%$rhoGF*,
+$*&#F7\"\")F4*,-%%diffG6$F(F+F3%\"cG\"\"%%#PiGF=%\"GGF=F(!\"#F4F4" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 192 "eqstate := p(t) = -rho(t):
+\n eq1 := simplify(grcomponent(EinEq(dn,dn), [t,t]) = 0):\n eq2 := sim
+plify(grcomponent(EinEq(dn,dn), [r,r]) = 0):\n E1 := subs(eqstate, eq1
+):\n E2 := subs(eqstate, eq2):" }}}{EXCHG {PARA 256 "" 0 "" {TEXT -1 
+35 "find the w=-1 when the K=\{1, 0, -1\}" }}{PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 52 "sys := [E1, E2]:\nsol := dsolve(sys, \{a(t), rho(t)\}
+);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#>%$solG7$<$/-%\"aG6#%\"tG,$*&#\"
+\"\"\"\"#F/**%$_C1GF/,&*&F/F/*&)-%$expG6#*&F2!\"\"F+F/F0F/)-F86#*&F2F;
+%$_C2GF/F0F/F;F/%\"KGF/F/F7F/F=F/F/F//F(,$*&F.F/**F2F/,&*&F6F/F<F/F/FA
+F/F/F7F;F=F;F/F/<#/-%$rhoGF*,$*&#F/\"\")F/**,&*(\"\"$F/)%\"cG\"\"%F/)-
+%%diffG6$F(F+F0F/F/*(FSF/FTF/FAF/F/F/%#PiGF;%\"GGF;F(!\"#F/F/" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 268 "rho_0 := 3*H^2/(8*Pi):\n Fr
+iedmann1 := diff(a(t), t)^2 = H^2*a(t)^2 - K:\n sol_K0 := dsolve(\{Fri
+edmann1, a(0) = a0\}, a(t)) assuming K = 0:\n sol_K1 := dsolve(\{Fried
+mann1, a(0) = a0\}, a(t)) assuming K = 1:\n sol_Km1 := dsolve(\{Friedm
+ann1, a(0) = a0\}, a(t)) assuming K = -1:" }}}{EXCHG {PARA 0 "> " 0 "
+" {MPLTEXT 1 0 234 " Friedmann1 := diff(a(t), t)^2 = (8*Pi*rho(t)/3)*a
+(t)^2 - K:\n rho_t := 3*(diff(a(t), t)^2 + K)/(8*Pi*a(t)^2):\n Friedma
+nn2 := diff(a(t), t$2)*a(t) + 2*diff(a(t), t)^2 + 2*K = 0:\n sol := ds
+olve(\{Friedmann1, Friedmann2\}, \{a(t), rho(t)\});" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#>%$solG7$<$/-%\"aG6#%\"tG-%'RootOfG6#,(-%$IntG6$*&,&*
+&)%#_aG\"\"%\"\"\"%\"KGF9!\"\"%$_C1GF9#F;\"\"#F7F>/F7;%!G%#_ZGF;F+F9%$
+_C2GF9/F(-F-6#,(-F16$,$F3F;F?F;F+F9FCF9<#/-%$rhoGF*,$*&#F9\"\")F9*(,&*
+&\"\"$F9)-%%diffG6$F(F+F>F9F;*&FVF9F:F9F;F9%#PiGF;F(!\"#F9F;" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 0 "" }}}}{MARK "22 0 0" 0 }
+{VIEWOPTS 1 1 0 1 1 1803 1 1 1 1 }{PAGENUMBERS 0 1 2 33 1 1 }

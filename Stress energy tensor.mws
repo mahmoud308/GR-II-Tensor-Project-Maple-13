@@ -1,0 +1,322 @@
+{VERSION 6 0 "IBM INTEL NT" "6.0" }
+{USTYLETAB {CSTYLE "Maple Input" -1 0 "Courier" 1 12 255 0 0 1 2 1 2 
+2 1 2 0 0 0 1 }{CSTYLE "2D Math" -1 2 "Times" 0 1 0 0 0 0 0 0 2 0 0 0 
+0 0 0 1 }{CSTYLE "2D Output" 2 20 "" 0 1 0 0 255 1 0 0 0 0 0 0 0 0 0 
+1 }{CSTYLE "Text" -1 209 "Times" 1 12 0 0 0 1 2 2 2 2 2 2 0 0 0 1 }
+{CSTYLE "" -1 256 "" 1 18 0 0 0 0 0 1 0 0 0 0 0 0 0 0 }{CSTYLE "" 209 
+257 "" 1 14 0 0 0 0 0 1 0 0 0 0 0 0 0 0 }{CSTYLE "" 209 258 "" 1 14 0 
+0 0 0 0 1 0 0 0 0 0 0 0 0 }{CSTYLE "" 209 259 "" 1 14 0 0 0 0 0 1 0 0 
+0 0 0 0 0 0 }{CSTYLE "" 209 260 "" 1 14 0 0 0 0 0 1 0 0 0 0 0 0 0 0 }
+{CSTYLE "" 209 261 "" 1 14 0 0 0 0 0 1 0 0 0 0 0 0 0 0 }{CSTYLE "" -1 
+262 "" 1 14 0 0 0 0 0 1 0 0 0 0 0 0 0 0 }{PSTYLE "Normal" -1 0 1 
+{CSTYLE "" -1 -1 "Times" 1 12 0 0 0 1 2 2 2 2 2 2 1 1 1 1 }1 1 0 0 0 
+0 2 0 2 0 2 2 0 1 }{PSTYLE "Text Output" -1 6 1 {CSTYLE "" -1 -1 "Cour
+ier" 1 10 0 0 255 1 2 2 2 2 2 1 2 1 3 1 }1 1 0 0 0 0 1 0 1 0 2 2 0 1 }
+{PSTYLE "Maple Output" -1 11 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 0 1 
+2 2 2 2 2 2 1 1 1 1 }3 3 0 0 0 0 2 0 2 0 2 2 0 1 }{PSTYLE "Normal257" 
+-1 207 1 {CSTYLE "" -1 -1 "Times" 1 18 0 0 0 1 2 1 2 2 2 2 1 1 1 1 }1 
+1 0 0 0 0 2 0 2 0 2 2 0 1 }{PSTYLE "Normal" -1 256 1 {CSTYLE "" -1 -1 
+"Times" 1 14 0 0 0 1 2 1 2 2 2 2 1 1 1 1 }1 1 0 0 0 0 2 0 2 0 2 2 0 1 
+}{PSTYLE "Normal" -1 257 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 0 1 2 1 
+2 2 2 2 1 1 1 1 }1 1 0 0 0 0 2 0 2 0 2 2 0 1 }{PSTYLE "Normal" -1 258 
+1 {CSTYLE "" -1 -1 "Times" 1 14 0 0 0 1 2 2 2 2 2 2 1 1 1 1 }1 1 0 0 
+0 0 2 0 2 0 2 2 0 1 }{PSTYLE "Normal256" -1 259 1 {CSTYLE "" -1 -1 "Ti
+mes" 1 18 0 0 0 1 2 1 2 2 2 2 1 1 1 1 }3 1 0 0 0 0 2 0 2 0 2 2 0 1 }
+{PSTYLE "Normal" -1 260 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 0 1 2 2 2 
+2 2 2 1 1 1 1 }3 1 0 0 0 0 2 0 2 0 2 2 0 1 }{PSTYLE "" 0 261 1 
+{CSTYLE "" -1 -1 "" 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }3 0 0 -1 -1 -1 0 
+0 0 0 0 0 -1 0 }{PSTYLE "" 0 262 1 {CSTYLE "" -1 -1 "" 0 1 0 0 0 0 0 
+0 0 0 0 0 0 0 0 0 }3 0 0 -1 -1 -1 0 0 0 0 0 0 -1 0 }{PSTYLE "" 0 263 
+1 {CSTYLE "" -1 -1 "" 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }3 0 0 -1 -1 -1 
+0 0 0 0 0 0 -1 0 }{PSTYLE "" 0 264 1 {CSTYLE "" -1 -1 "" 0 1 0 0 0 0 
+0 0 0 0 0 0 0 0 0 0 }3 0 0 -1 -1 -1 0 0 0 0 0 0 -1 0 }}
+{SECT 0 {EXCHG {PARA 260 "" 0 "" {TEXT 256 107 "Define the stress-ener
+gy tensor(s)\nperfect fluid, electromagentism and scalar field\nin Min
+kowski background" }}{PARA 0 "" 0 "" {TEXT -1 0 "" }}{PARA 0 "" 0 "" 
+{TEXT -1 0 "" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 13 "exit:restar
+t;" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 35 "libname:=`C:/Grtii(6)
+/Lib`,libname:" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 14 "readlib(g
+rii):" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 11 "grtensor():" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%=GRTensorII~Version~1.79~(R4)G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%06~February~2001G" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%ZDeveloped~by~Peter~Musgrave,~Denis~Pollney~and~Kayl
+l~LakeG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%DCopyright~1994-2001~by~th
+e~authors.G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%inLatest~version~avail
+able~from:~http://grtensor.phy.queensu.ca/G" }}}{EXCHG {PARA 0 "> " 0 
+"" {MPLTEXT 1 0 44 "grOptionMetricPath := `C:/Grtii(6)/Metrics`:" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 12 "makeg(Mink):" }}{PARA 6 "" 
+1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 1 " " }}{PARA 6 "" 1 "" 
+{TEXT -1 46 "Makeg 2.0: GRTensor metric/basis entry utility" }}{PARA 
+6 "" 1 "" {TEXT -1 1 " " }}{PARA 6 "" 1 "" {TEXT -1 41 "To quit makeg,
+ type 'exit' at any prompt." }}{PARA 6 "" 1 "" {TEXT -1 1 " " }}{PARA 
+6 "" 1 "" {TEXT -1 44 "Do you wish to enter a 1) metric [g(dn,dn)]," }
+}{PARA 6 "" 1 "" {TEXT -1 44 "                       2) line element [
+ds]," }}{PARA 6 "" 1 "" {TEXT -1 63 "                       3) non-hol
+onomic basis [e(1)...e(n)], or" }}{PARA 6 "" 1 "" {TEXT -1 49 "       \+
+                4) NP tetrad [l,n,m,mbar]?" }}{PARA 6 "" 1 "" {TEXT 
+-1 0 "" }}}{EXCHG {PARA 0 "makeg>" 0 "" {MPLTEXT 1 0 2 "1;" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#\"\"\"" }}}{EXCHG {PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 16 "[t,r,theta,phi];" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#7
+&%\"tG%\"rG%&thetaG%$phiG" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 2 
+"1;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#\"\"\"" }}}{EXCHG {PARA 0 "> " 
+0 "" {MPLTEXT 1 0 3 "-1;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#!\"\"" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 2 "1;" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#\"\"\"" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 4 "r^2
+;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#*$)%\"rG\"\"#\"\"\"" }}}{EXCHG 
+{PARA 0 "> " 0 "" {MPLTEXT 1 0 17 "r^2*sin(theta)^2;" }}{PARA 11 "" 1 
+"" {XPPMATH 20 "6#*&)%\"rG\"\"#\"\"\")-%$sinG6#%&thetaGF&F'" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 3 "\{\};" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#<\"" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 2 "0;" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#\"\"!" }}}{EXCHG {PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 0 "" }}}{EXCHG {PARA 0 "" 0 "" {TEXT 259 21 "The 4-veloci
+ty vector" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 57 "grdef ( `U\{^a
+\} := [1,0,0,0]` ):grnormalize ( U(up), -1 );" }}{PARA 6 "" 1 "" 
+{TEXT -1 36 "Components assigned for metric: Mink" }}{PARA 6 "" 1 "" 
+{TEXT -1 28 "Created definition for U(up)" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%LThe~components~of~the~normalized~vector~areG" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%\"UG%\"tG\"\"\"" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#/)%\"UG%\"rG\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#
+/)%\"UG%&thetaG\"\"!" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%\"UG%$phiG
+\"\"!" }}{PARA 6 "" 1 "" {TEXT -1 66 "Do you wish to overwrite U(up) w
+ith the normalized vector? (1=yes)" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}
+}{EXCHG {PARA 0 "grnormalize>" 0 "" {MPLTEXT 1 0 2 "1;" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#\"\"\"" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 
+68 "grcalc(U(dn),1):gralter(U(dn),1):\ngrdisplay(U(up)):grdisplay(U(dn
+)):" }}{PARA 6 "" 1 "" {TEXT -1 29 "Created definition for U(dn) " }}
+{PARA 6 "" 1 "" {TEXT -1 41 "Calculated U(dn) for Mink (0.000000 sec.)
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 6 "
+" 1 "" {TEXT -1 48 "Component simplification of a GRTensorII object:" 
+}}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 41 "Applyin
+g routine simplify to object U(dn)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#
+/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Min
+k~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%&U(up)G" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6#-%\"UG6#%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#/)%\"UG%\"aGK%'vectorG6#7&\"\"\"\"\"!F,F,Q(pprint06\"" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#%8For~the~Mink~spacetime:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%&U(dn)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%\"UG6#%#d
+nG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/&%\"UG6#%\"aGK%'vectorG6#7&!\"
+\"\"\"!F-F-Q(pprint06\"" }}}{EXCHG {PARA 260 "" 0 "" {TEXT -1 0 "" }}
+{PARA 260 "" 0 "" {TEXT 260 37 "Stress-Energy Tensor of perfect fluid
+" }}{PARA 0 "" 0 "" {TEXT -1 0 "" }}}{EXCHG {PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 116 "grdef(`Tm\{m n\}:=(rho(r)+p(r))*U\{m\}*U\{n\}+p(r)*g
+\{m n\}`);\ngrcalc(Tm(dn,up));gralter(Tm(dn,up),1);\ngrdisplay(Tm(dn,u
+p));" }}{PARA 6 "" 1 "" {TEXT -1 32 "Created definition for Tm(dn,dn)
+" }}{PARA 6 "" 1 "" {TEXT -1 33 "Created definition for Tm(dn,up) " }}
+{PARA 6 "" 1 "" {TEXT -1 45 "Calculated Tm(dn,dn) for Mink (0.000000 s
+ec.)" }}{PARA 6 "" 1 "" {TEXT -1 40 "Calculated detg for Mink (0.00000
+0 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 44 "Calculated g(up,up) for Mink (
+0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 45 "Calculated Tm(dn,up) fo
+r Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~
+G$\"\"!F&" }}{PARA 6 "" 1 "" {TEXT -1 48 "Component simplification of \+
+a GRTensorII object:" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "
+" {TEXT -1 45 "Applying routine simplify to object Tm(dn,up)" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%8For~the~Mink~spacetime:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%*Tm(dn,up)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%#TmG6
+$%#dnG%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)&%#TmG6#%\"aG%\"bGK%'
+matrixG6#7&7&,$-%$rhoG6#%\"rG!\"\"\"\"!F5F57&F5-%\"pGF2F5F57&F5F5F7F57
+&F5F5F5F7Q(pprint06\"" }}}{EXCHG {PARA 207 "" 0 "" {TEXT -1 29 "The fl
+uid continuity equation" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 81 "
+grdef(`Mcont\{^a\}:=Tm\{^a ^b; b\}`);\ngrcalcalter(Mcont(up),1):\ngrdi
+splay(Mcont(up));" }}{PARA 6 "" 1 "" {TEXT -1 33 "Created definition f
+or Tm(up,up) " }}{PARA 6 "" 1 "" {TEXT -1 38 "Created a definition for
+ Tm(up,up,cdn)" }}{PARA 6 "" 1 "" {TEXT -1 32 "Created definition for \+
+Mcont(up)" }}{PARA 6 "" 1 "" {TEXT -1 50 "Simplification will be appli
+ed during calculation." }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 
+1 "" {TEXT -1 48 "Applying routine simplify to object g(dn,dn,pdn)" }}
+{PARA 6 "" 1 "" {TEXT -1 48 "Calculated g(dn,dn,pdn) for Mink (0.01500
+0 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Applying routine simplify to o
+bject Chr(dn,dn,dn)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Calculated Chr(dn,
+dn,dn) for Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Applyi
+ng routine simplify to object Chr(dn,dn,up)" }}{PARA 6 "" 1 "" {TEXT 
+-1 49 "Calculated Chr(dn,dn,up) for Mink (0.000000 sec.)" }}{PARA 6 "
+" 1 "" {TEXT -1 45 "Applying routine simplify to object Tm(up,up)" }}
+{PARA 6 "" 1 "" {TEXT -1 45 "Calculated Tm(up,up) for Mink (0.000000 s
+ec.)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Applying routine simplify to obje
+ct Tm(up,up,cdn)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Calculated Tm(up,up,c
+dn) for Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 45 "Applying \+
+routine simplify to object Mcont(up)" }}{PARA 6 "" 1 "" {TEXT -1 45 "C
+alculated Mcont(up) for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/%*CPU~Time~G$\"#:!\"$" }}{PARA 11 "" 1 "" {XPPMATH 20 
+"6#%8For~the~Mink~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%*Mco
+nt(up)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%&McontG6#%#upG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/)%&McontG%\"aGK%'vectorG6#7&\"\"!-%%diffG6$
+-%\"pG6#%\"rGF2F+F+Q(pprint06\"" }}}{EXCHG {PARA 264 "" 0 "" {TEXT -1 
+0 "" }}{PARA 263 "" 0 "" {TEXT 261 40 "Stress-Energy Tensor of Electro
+magnetism" }}{PARA 0 "" 0 "" {TEXT -1 0 "" }}}{EXCHG {PARA 0 "> " 0 "
+" {MPLTEXT 1 0 61 "grdef(`A\{a\}:=[Q(r),0,0,0]`);\ngrcalc(A(dn)):\ngrd
+isplay(A(dn));" }}{PARA 6 "" 1 "" {TEXT -1 36 "Components assigned for
+ metric: Mink" }}{PARA 6 "" 1 "" {TEXT -1 28 "Created definition for A
+(dn)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Mink~spacetime:G" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%&A(dn)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#
+-%\"AG6#%#dnG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/&%\"AG6#%\"aGK%'vect
+orG6#7&-%\"QG6#%\"rG\"\"!F0F0Q(pprint06\"" }}}{EXCHG {PARA 0 "> " 0 "
+" {MPLTEXT 1 0 72 "grdef(`F\{[a b]\} := -2*A\{[a;b]\}`);\ngrcalc(F(dn,
+dn)):\ngrdisplay(F(dn,dn));" }}{PARA 6 "" 1 "" {TEXT -1 34 "Created a \+
+definition for A(dn,cdn)" }}{PARA 6 "" 1 "" {TEXT -1 31 "Created defin
+ition for F(dn,dn)" }}{PARA 6 "" 1 "" {TEXT -1 45 "Calculated A(dn,cdn
+) for Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 44 "Calculated \+
+F(dn,dn) for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/
+%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Mink
+~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%)F(dn,dn)G" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#-%\"FG6$%#dnGF&" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/*&&%\"FG6#%\"aG\"\"\"&%!G6#%\"bGF)K%'matrixG6#7&7&\"\"
+!,$-%%diffG6$-%\"QG6#%\"rGF;!\"\"F3F37&F5F3F3F37&F3F3F3F3F>Q(pprint06
+\"" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 100 "grdef(`Id\{a b c\}:=
+F\{a b ; c\}+F\{b c ; a\}+F\{c a ; b\}`);\ngrcalc(Id(dn,dn,dn));\ngrdi
+splay(Id(dn,dn,dn));" }}{PARA 6 "" 1 "" {TEXT -1 37 "Created a definit
+ion for F(dn,dn,cdn)" }}{PARA 6 "" 1 "" {TEXT -1 35 "Created definitio
+n for Id(dn,dn,dn)" }}{PARA 6 "" 1 "" {TEXT -1 48 "Calculated F(dn,dn,
+cdn) for Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 48 "Calculat
+ed Id(dn,dn,dn) for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~t
+he~Mink~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%-Id(dn,dn,dn)G
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%-Id(dn,dn,dn)G%8All~components~a
+re~zeroG" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 146 "grdef(`Tem\{(a
+ b)\} :=  1/4/Pi*(F\{a c\} *F\{b ^c\} - (1/4)*g\{a b\}*F\{d e\}* F\{^d
+ ^e\})`);\ngrcalc(Tem(dn,up)):gralter(Tem(dn,up),1):\ngrdisplay(Tem(dn
+,up));" }}{PARA 6 "" 1 "" {TEXT -1 32 "Created definition for F(dn,up)
+ " }}{PARA 6 "" 1 "" {TEXT -1 32 "Created definition for F(up,up) " }}
+{PARA 6 "" 1 "" {TEXT -1 33 "Created definition for Tem(dn,dn)" }}
+{PARA 6 "" 1 "" {TEXT -1 34 "Created definition for Tem(dn,up) " }}
+{PARA 6 "" 1 "" {TEXT -1 44 "Calculated F(dn,up) for Mink (0.000000 se
+c.)" }}{PARA 6 "" 1 "" {TEXT -1 44 "Calculated F(up,up) for Mink (0.00
+0000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 46 "Calculated Tem(dn,dn) for M
+ink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 46 "Calculated Tem(dn,
+up) for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU
+~Time~G$\"\"!F&" }}{PARA 6 "" 1 "" {TEXT -1 48 "Component simplificati
+on of a GRTensorII object:" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 
+"" 1 "" {TEXT -1 46 "Applying routine simplify to object Tem(dn,up)" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#%8For~the~Mink~spacetime:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%+Tem(dn,up)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%$Tem
+G6$%#dnG%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)&%$TemG6#%\"aG%\"bG
+K%'matrixG6#7&7&,$*&#\"\"\"\"\")F2*&%#PiG!\"\"-%%diffG6$-%\"QG6#%\"rGF
+=\"\"#F2F6\"\"!F?F?7&F?F/F?F?7&F?F?,$*&#F2F3F2F4F2F2F?7&F?F?F?FBQ(ppri
+nt06\"" }}}{EXCHG {PARA 0 "" 0 "" {TEXT 262 19 "Traceless condition" }
+}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 56 "grdef(`Trem:=Tem\{^a a\}`)
+:\ngrcalc(Trem):\ngrdisplay(Trem):" }}{PARA 6 "" 1 "" {TEXT -1 34 "Cre
+ated definition for Tem(up,dn) " }}{PARA 6 "" 1 "" {TEXT -1 27 "Create
+d definition for Trem" }}{PARA 6 "" 1 "" {TEXT -1 46 "Calculated Tem(u
+p,dn) for Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 40 "Calcula
+ted Trem for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/
+%*CPU~Time~G$\"\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Mink
+~spacetime:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%%TremG" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#/%%TremG%8All~components~are~zeroG" }}}{EXCHG 
+{PARA 0 "> " 0 "" {MPLTEXT 1 0 85 "grdef(`EMcont\{^a\}:=Tem\{^a ^b; b
+\}`);\ngrcalcalter(EMcont(up),1):\ngrdisplay(EMcont(up));" }}{PARA 6 "
+" 1 "" {TEXT -1 34 "Created definition for Tem(up,up) " }}{PARA 6 "" 
+1 "" {TEXT -1 39 "Created a definition for Tem(up,up,cdn)" }}{PARA 6 "
+" 1 "" {TEXT -1 33 "Created definition for EMcont(up)" }}{PARA 6 "" 1 
+"" {TEXT -1 50 "Simplification will be applied during calculation." }}
+{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 46 "Applying \+
+routine simplify to object Tem(up,up)" }}{PARA 6 "" 1 "" {TEXT -1 46 "
+Calculated Tem(up,up) for Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" 
+{TEXT -1 50 "Applying routine simplify to object Tem(up,up,cdn)" }}
+{PARA 6 "" 1 "" {TEXT -1 50 "Calculated Tem(up,up,cdn) for Mink (0.000
+000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 46 "Applying routine simplify to
+ object EMcont(up)" }}{PARA 6 "" 1 "" {TEXT -1 46 "Calculated EMcont(u
+p) for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~
+Time~G$\"\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Mink~space
+time:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%+EMcont(up)G" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#-%'EMcontG6#%#upG" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#/)%'EMcontG%\"aGK%'vectorG6#7&\"\"!,$*&#\"\"\"\"\"%F/**-%%diffG6
+$-%\"QG6#%\"rGF8F/,&*&-F36$F5-%\"$G6$F8\"\"#F/F8F/F/*&F@F/F2F/F/F/%#Pi
+G!\"\"F8FCF/FCF+F+Q(pprint06\"" }}}{EXCHG {PARA 0 "" 0 "" {TEXT 209 
+40 "The electromagnetism continuity equation" }}}{EXCHG {PARA 0 "> " 
+0 "" {MPLTEXT 1 0 61 "grdef(`J\{^a\}:=F\{^a ^b; b\}`);\ngrcalc(J(up)):
+\ngrdisplay(J(up));" }}{PARA 6 "" 1 "" {TEXT -1 37 "Created a definiti
+on for F(up,up,cdn)" }}{PARA 6 "" 1 "" {TEXT -1 28 "Created definition
+ for J(up)" }}{PARA 6 "" 1 "" {TEXT -1 48 "Calculated F(up,up,cdn) for
+ Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 41 "Calculated J(up)
+ for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Ti
+me~G$\"\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Mink~spaceti
+me:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%&J(up)G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#-%\"JG6#%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%\"J
+G%\"aGK%'vectorG6#7&*&,&*&-%%diffG6$-%\"QG6#%\"rG-%\"$G6$F4\"\"#\"\"\"
+F4F9F9*&F8F9-F/6$F1F4F9F9F9F4!\"\"\"\"!F>F>Q(pprint06\"" }}}{EXCHG 
+{PARA 0 "> " 0 "" {MPLTEXT 1 0 45 "eqns := grcomponent(J(up),[1]);\nds
+olve(eqns);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#>%%eqnsG*&,&*&-%%diffG6
+$-%\"QG6#%\"rG-%\"$G6$F.\"\"#\"\"\"F.F3F3*&F2F3-F)6$F+F.F3F3F3F.!\"\"
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%\"QG6#%\"rG,&%$_C1G\"\"\"*&%$_C
+2GF*F'!\"\"F*" }}}{EXCHG {PARA 262 "" 0 "" {TEXT -1 0 "" }}{PARA 261 "
+" 0 "" {TEXT 258 36 "Stress-Energy Tensor of Scalar field" }}{PARA 0 "
+" 0 "" {TEXT -1 0 "" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 24 "grde
+f(`Scal := Phi(r)`);" }}{PARA 6 "" 1 "" {TEXT -1 27 "Created definitio
+n for Scal" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 130 "grdef(`Ts\{i
+ j\} := Scal\{,i\}*Scal\{,j\} -g\{i j\}*(1/2*CDsq[Scal]+V(r))`);\ngrca
+lc(Ts(dn,up)):gralter(Ts(dn,up),1):\ngrdisplay(Ts(dn,up));" }}{PARA 6 
+"" 1 "" {TEXT -1 34 "Created a definition for Scal(pdn)" }}{PARA 6 "" 
+1 "" {TEXT -1 32 "Created definition for Ts(dn,dn)" }}{PARA 6 "" 1 "" 
+{TEXT -1 33 "Created definition for Ts(dn,up) " }}{PARA 6 "" 1 "" 
+{TEXT -1 34 "Created a definition for Scal(cdn)" }}{PARA 6 "" 1 "" 
+{TEXT -1 40 "Calculated Scal for Mink (0.000000 sec.)" }}{PARA 6 "" 1 
+"" {TEXT -1 45 "Calculated Scal(cdn) for Mink (0.000000 sec.)" }}
+{PARA 6 "" 1 "" {TEXT -1 46 "Calculated CDsq[Scal] for Mink (0.000000 \+
+sec.)" }}{PARA 6 "" 1 "" {TEXT -1 45 "Calculated Scal(pdn) for Mink (0
+.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 45 "Calculated Ts(dn,dn) for
+ Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 45 "Calculated Ts(dn
+,up) for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CP
+U~Time~G$\"\"!F&" }}{PARA 6 "" 1 "" {TEXT -1 48 "Component simplificat
+ion of a GRTensorII object:" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 
+6 "" 1 "" {TEXT -1 45 "Applying routine simplify to object Ts(dn,up)" 
+}}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#%8For~the~Mink~spacetime:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%*Ts(dn,up)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%#TsG6
+$%#dnG%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)&%#TsG6#%\"aG%\"bGK%'
+matrixG6#7&7&,&*&#\"\"\"\"\"#F2*$)-%%diffG6$-%$PhiG6#%\"rGF<F3F2F2!\"
+\"-%\"VGF;F=\"\"!F@F@7&F@,&*&#F2F3F2F4F2F2F>F=F@F@7&F@F@F/F@7&F@F@F@F/
+Q(pprint06\"" }}}{EXCHG {PARA 260 "" 0 "" {TEXT 209 36 "The Scalar fie
+ld continuity equation" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 91 "g
+rdef(`KG\{^a\}:=Ts\{^a ^b; b\}`);\ngrcalcalter(KG(up),1):\ngralter(KG(
+up),1):\ngrdisplay(KG(up));" }}{PARA 6 "" 1 "" {TEXT -1 33 "Created de
+finition for Ts(up,up) " }}{PARA 6 "" 1 "" {TEXT -1 38 "Created a defi
+nition for Ts(up,up,cdn)" }}{PARA 6 "" 1 "" {TEXT -1 29 "Created defin
+ition for KG(up)" }}{PARA 6 "" 1 "" {TEXT -1 50 "Simplification will b
+e applied during calculation." }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}
+{PARA 6 "" 1 "" {TEXT -1 45 "Applying routine simplify to object Ts(up
+,up)" }}{PARA 6 "" 1 "" {TEXT -1 45 "Calculated Ts(up,up) for Mink (0.
+000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Applying routine simplify
+ to object Ts(up,up,cdn)" }}{PARA 6 "" 1 "" {TEXT -1 49 "Calculated Ts
+(up,up,cdn) for Mink (0.000000 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 42 "A
+pplying routine simplify to object KG(up)" }}{PARA 6 "" 1 "" {TEXT -1 
+42 "Calculated KG(up) for Mink (0.000000 sec.)" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}{PARA 6 "" 1 "" {TEXT -1 48 "C
+omponent simplification of a GRTensorII object:" }}{PARA 6 "" 1 "" 
+{TEXT -1 0 "" }}{PARA 6 "" 1 "" {TEXT -1 42 "Applying routine simplify
+ to object KG(up)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"
+\"!F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%8For~the~Mink~spacetime:G" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#%'KG(up)G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#-%#KGG6#%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%#KG
+G%\"aGK%'vectorG6#7&\"\"!*&,(*(-%%diffG6$-%$PhiG6#%\"rGF5\"\"\"-F06$F2
+-%\"$G6$F5\"\"#F6F5F6F6*&-F06$-%\"VGF4F5F6F5F6!\"\"*&F<F6)F/F<F6F6F6F5
+FBF+F+Q(pprint06\"" }}}{EXCHG {PARA 260 "" 0 "" {TEXT -1 0 "" }}{PARA 
+260 "" 0 "" {TEXT -1 0 "" }{TEXT 257 26 "Total stress-energy tensor" }
+}{PARA 0 "" 0 "" {TEXT -1 0 "" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 
+0 51 "grdef(`TT\{ i j \} := Tm\{i j\} + Tem\{i j\} + Ts\{i j\}`);" }}
+{PARA 6 "" 1 "" {TEXT -1 32 "Created definition for TT(dn,dn)" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 74 "grdef(`cons\{ ^i \}:= TT\{^i
+ ^j;j\}`); \ngrcalc(cons(up));\ngralter(cons(up),1);" }}{PARA 6 "" 1 "
+" {TEXT -1 33 "Created definition for TT(up,up) " }}{PARA 6 "" 1 "" 
+{TEXT -1 38 "Created a definition for TT(up,up,cdn)" }}{PARA 6 "" 1 "
+" {TEXT -1 31 "Created definition for cons(up)" }}{PARA 6 "" 1 "" 
+{TEXT -1 45 "Calculated TT(dn,dn) for Mink (0.000000 sec.)" }}{PARA 6 
+"" 1 "" {TEXT -1 45 "Calculated TT(up,up) for Mink (0.000000 sec.)" }}
+{PARA 6 "" 1 "" {TEXT -1 49 "Calculated TT(up,up,cdn) for Mink (0.0160
+00 sec.)" }}{PARA 6 "" 1 "" {TEXT -1 44 "Calculated cons(up) for Mink \+
+(0.000000 sec.)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"#;!
+\"$" }}{PARA 6 "" 1 "" {TEXT -1 48 "Component simplification of a GRTe
+nsorII object:" }}{PARA 6 "" 1 "" {TEXT -1 0 "" }}{PARA 6 "" 1 "" 
+{TEXT -1 44 "Applying routine simplify to object cons(up)" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6#/%*CPU~Time~G$\"\"!F&" }}}{EXCHG {PARA 0 "> " 
+0 "" {MPLTEXT 1 0 20 "grdisplay(cons(up));" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%8For~the~Mink~spacetime:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%)cons(up)G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#-%%consG
+6#%#upG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/)%%consG%\"aGK%'vectorG6#7
+&\"\"!,$*&#\"\"\"\"\"%F/*(,.**F0F/%\"rGF/-%%diffG6$-%\"pG6#F4F4F/%#PiG
+F/F/*(F4F/-F66$-%\"QGF:F4F/-F66$F?-%\"$G6$F4\"\"#F/!\"\"*,F0F/F4F/-F66
+$-%$PhiGF:F4F/F;F/-F66$FKFCF/F/**F0F/F4F/-F66$-%\"VGF:F4F/F;F/FG*&FFF/
+)F=FFF/FG*(\"\")F/)FIFFF/F;F/F/F/F;FGF4FGF/F/F+F+Q(pprint06\"" }}}
+{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 0 "" }}}}{MARK "45 0 0" 0 }
+{VIEWOPTS 1 1 0 1 1 1803 1 1 1 1 }{PAGENUMBERS 0 1 2 33 1 1 }
